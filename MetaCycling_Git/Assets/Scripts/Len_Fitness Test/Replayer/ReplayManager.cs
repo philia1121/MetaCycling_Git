@@ -43,7 +43,7 @@ public class ReplayManager : MonoBehaviour
 
         folderPath = Application.persistentDataPath;
 
-        RefreshReplayList();
+        //RefreshReplayList();
         if(m_Fitness.calibratedStartPos == Vector3.zero)
             calibratedStartpos = Vector3.zero;
 
